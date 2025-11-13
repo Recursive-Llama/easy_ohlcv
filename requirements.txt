@@ -1,0 +1,12 @@
+# DEX_OHLC Requirements
+# Install with: pip install -r requirements.txt
+
+# Database
+supabase>=2.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Environment variables (optional, but recommended)
+python-dotenv>=1.0.0
+
